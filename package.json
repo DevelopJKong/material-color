@@ -1,0 +1,42 @@
+{
+    "name": "material-color",
+    "displayName": "Material Color",
+    "description": "material syntax highlighting",
+    "version": "1.5.0",
+    "publisher": "guobing",
+    "icon": "logo.png",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/codeime/Material-Color"
+    },
+    "engines": {
+        "vscode": "*"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Material Color(Dark Modern)",
+                "uiTheme": "vs-dark",
+                "path": "./src/modern.json"
+            },
+            {
+                "label": "Material Color",
+                "uiTheme": "vs-dark",
+                "path": "./src/dark.json"
+            }
+        ],
+        "iconThemes": [
+            {
+                "id": "Material Color",
+                "label": "Material Color",
+                "path": "./src/icon.json"
+            }
+        ]
+    },
+    "volta": {
+        "node": "22.17.0"
+    }
+}
